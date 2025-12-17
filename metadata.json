@@ -1,0 +1,7 @@
+{
+  "name": "LabelMark Generator",
+  "description": "A tool to generate printable 1.5x1.5 inch labels on an A4 sheet for Dexe Shampoo.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
